@@ -1,6 +1,8 @@
 # Craft CMS 3 - Froala WYSIWYG Editor Changelog
 
-- Updated editor to version 5.6.1 along with the plugin version\## v5.6.1 - 2026-12-08
+- Updated editor to version 5.6.1 along with the plugin version
+## v5.6.1 - 2026-12-08
+
 - Updated editor to version 5.6.0 along with the plugin version
 ## v5.6.0 - 2026-11-18
 
